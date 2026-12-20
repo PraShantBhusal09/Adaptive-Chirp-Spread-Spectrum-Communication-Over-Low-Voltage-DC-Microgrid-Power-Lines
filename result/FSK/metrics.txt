@@ -1,0 +1,10 @@
+Modulation                    : FSK
+Recording length              : 600.7 s
+Frames sent (evaluated)       : 599
+Frames delivered (CRC OK)     : 325
+Packet delivery ratio         : 54.26 %
+Frame error ratio             : 45.74 %
+CRC failures at receiver      : 274
+Undetected power errors       : 0
+SNR mean / min / std          : 10.1 / 6.3 / 1.4 dB
+Latency (Tx print -> Rx frame): 163 ms (std 1 ms)
