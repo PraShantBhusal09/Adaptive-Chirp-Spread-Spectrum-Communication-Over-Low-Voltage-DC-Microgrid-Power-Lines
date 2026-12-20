@@ -1,0 +1,9 @@
+Recording length              : 600.5 s
+Frames sent (evaluated)       : 598
+Frames delivered (CRC OK)     : 475
+Packet delivery ratio         : 79.43 %
+Frame error ratio             : 20.57 %
+CRC failures at receiver      : 124
+Undetected power errors       : 0
+SNR mean / min / std          : 19.3 / 17.3 / 0.6 dB
+Latency (Tx print -> Rx frame): 220 ms (std 1 ms)
